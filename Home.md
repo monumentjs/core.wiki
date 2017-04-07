@@ -1,1 +1,1 @@
-Welcome to the Core wiki!
+> This repository contains the core functionality of standard library.
