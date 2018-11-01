@@ -2,6 +2,7 @@
 
 - [ ] Date and time
 - [ ] Async utils and task scheduler
+- [ ] Reflection API
 - [ ] Dependency Injection container
 - [ ] Logger
 - [ ] Object-oriented NodeJS API
