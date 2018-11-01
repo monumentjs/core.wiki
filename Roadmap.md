@@ -11,7 +11,10 @@
 ## 1.0.0 (December 2018)
 
 - [ ] Collections
-  - [ ] Read-only
-  - [ ] Mutable
-  - [ ] Immutable
+  - [ ] List
+  - [ ] Set
+  - [ ] Queue
+  - [ ] Stack
+  - [ ] Map
+  - [ ] MultiValueMap
 - [x] Events
