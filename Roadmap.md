@@ -2,6 +2,9 @@ Project roadmap:
 
 ## 1.0.0
 
-- [] Collections
-- [] Events
-- [] Date and time
+- [ ] Collections
+  - [ ] Read-only
+  - [ ] Mutable
+  - [ ] Immutable
+- [x] Events
+- [ ] Date and time
