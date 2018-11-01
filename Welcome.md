@@ -1,4 +1,7 @@
-First of all, thank you for joining the project!
+First of all, thank you for joining!
+
+This project is collection of common solutions which empowers development of projects built with it. 
+The most significant goals behind it are: modular structure, integration of components, low coupling, reliability and performance.
 
 Here are few links to help you get started:
 
