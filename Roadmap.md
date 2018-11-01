@@ -1,6 +1,5 @@
 ## Future
 
-- [ ] Date and time
 - [ ] Async utils and task scheduler
 - [ ] Reflection API
 - [ ] Dependency Injection container
@@ -11,11 +10,69 @@
 
 ## 1.0.0 (December 2018)
 
+- [x] Events
 - [ ] Collections
   - [ ] List
+    - [ ] Read Only
+    - [ ] Mutable
+    - [ ] Immutable
+    - [ ] Observable
+    - [ ] Ordered
+    - [ ] Prioritized
+    - [ ] Number Range
   - [ ] Set
+    - [ ] Read Only
+    - [ ] Mutable
+    - [ ] Immutable
+    - [ ] Observable
   - [ ] Queue
+    - [ ] Read Only
+    - [ ] Mutable
+    - [ ] Immutable
+    - [ ] Observable
   - [ ] Stack
+    - [ ] Read Only
+    - [ ] Mutable
+    - [ ] Immutable
+    - [ ] Observable
   - [ ] Map
+    - [ ] Read Only
+    - [ ] Mutable
+    - [ ] Immutable
+    - [ ] Observable
   - [ ] MultiValueMap
-- [x] Events
+    - [ ] Read Only
+    - [ ] Mutable
+    - [ ] Immutable
+    - [ ] Observable
+  - [ ] Tree
+    - [ ] Read Only
+    - [ ] Mutable
+    - [ ] Observable
+- [ ] Date and time
+  - [ ] Date
+    - [ ] Components
+    - [ ] Parser
+    - [ ] Serializer
+    - [ ] Builder
+  - [ ] Time
+    - [ ] Components
+    - [ ] Parser
+    - [ ] Serializer
+    - [ ] Builder
+  - [ ] DateTime
+    - [ ] Components
+    - [ ] Parser
+    - [ ] Serializer
+    - [ ] Builder
+- [ ] Class loader
+- [ ] URI
+  - [ ] Components
+  - [ ] Parser
+  - [ ] Serializer
+  - [ ] Builder
+- [ ] Version
+  - [ ] Components
+  - [ ] Parser
+  - [ ] Serializer
+  - [ ] Builder
