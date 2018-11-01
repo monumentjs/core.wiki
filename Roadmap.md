@@ -13,41 +13,40 @@
 - [x] Events
 - [ ] Collections
   - [ ] List
-    - [ ] Read Only
-    - [ ] Mutable
+    - [x] Read Only
+    - [x] Mutable
     - [ ] Immutable
     - [ ] Observable
     - [ ] Ordered
     - [ ] Prioritized
     - [ ] Number Range
   - [ ] Set
-    - [ ] Read Only
-    - [ ] Mutable
+    - [x] Read Only
+    - [x] Mutable
     - [ ] Immutable
     - [ ] Observable
   - [ ] Queue
-    - [ ] Read Only
-    - [ ] Mutable
+    - [x] Read Only
+    - [x] Mutable
     - [ ] Immutable
     - [ ] Observable
   - [ ] Stack
-    - [ ] Read Only
-    - [ ] Mutable
+    - [x] Read Only
+    - [x] Mutable
     - [ ] Immutable
     - [ ] Observable
   - [ ] Map
-    - [ ] Read Only
-    - [ ] Mutable
+    - [x] Read Only
+    - [x] Mutable
     - [ ] Immutable
     - [ ] Observable
   - [ ] MultiValueMap
-    - [ ] Read Only
-    - [ ] Mutable
+    - [x] Read Only
+    - [x] Mutable
     - [ ] Immutable
     - [ ] Observable
-  - [ ] Tree
-    - [ ] Read Only
-    - [ ] Mutable
+  - [x] Tree
+    - [x] Mutable
     - [ ] Observable
 - [ ] Date and time
   - [ ] Date
