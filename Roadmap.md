@@ -8,7 +8,7 @@
 - [ ] Console application framework
 - [ ] Testing framework with DI
 
-## 1.0.0 (December 2018)
+## 1.0.0
 
 - [x] Events
 - [ ] Collections
