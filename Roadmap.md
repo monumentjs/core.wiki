@@ -15,8 +15,8 @@
   - [ ] List
     - [x] Read Only
     - [x] Mutable
-    - [ ] Immutable
-    - [ ] Observable
+    - [x] Immutable
+    - [x] Observable
     - [ ] Ordered
     - [ ] Prioritized
     - [ ] Number Range
@@ -64,12 +64,12 @@
     - [ ] Parser
     - [ ] Serializer
     - [ ] Builder
-- [ ] Class loader
-- [ ] URI
-  - [ ] Components
-  - [ ] Parser
-  - [ ] Serializer
-  - [ ] Builder
+- [x] Class loader
+- [x] URI
+  - [x] Components
+  - [x] Parser
+  - [x] Serializer
+  - [x] Builder
 - [x] Version
   - [x] Components
   - [x] Parser
