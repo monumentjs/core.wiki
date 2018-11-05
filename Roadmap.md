@@ -2,6 +2,7 @@
 
 - [ ] Async utils and task scheduler
 - [ ] Reflection API
+- [ ] Class loader
 - [ ] Dependency Injection container
 - [ ] Logger
 - [ ] Object-oriented NodeJS API
@@ -64,7 +65,6 @@
     - [ ] Parser
     - [ ] Serializer
     - [ ] Builder
-- [x] Class loader
 - [x] URI
   - [x] Components
   - [x] Parser
