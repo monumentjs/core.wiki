@@ -114,7 +114,9 @@ describe('ChildProcess', () => {
 describe('ClassOrInterfaceName', () => {
   // beforeEach() and other hooks at the beginning of 'describe'
 
+  // add parentheses to show that it's a test of method
   describe('method()', () => {
+    // start test case with "should", example: "it should start lifecycle"
     it('should <description of behavior>', () => {
       // PREPARE
       // Create or obtain instance
@@ -128,6 +130,7 @@ describe('ClassOrInterfaceName', () => {
     });
   });
 
+  // describe signature of method, it's especially useful when testing overloads of method
   describe('method(string, number)', () => {
     it('should <description of behavior>', () => {
       // PREPARE
