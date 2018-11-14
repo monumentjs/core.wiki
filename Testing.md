@@ -20,6 +20,8 @@ Tests located in *test* directory of each package.
 **Specification file** name must end up with **`.spec.ts`**.
 Test files will be _automatically_ detected and executed by Jest (see configuration in main package.json)
 
+For each class or interface in `src` directory there should be test or specification in `test` directory with the same path.
+
 ```
 packages/
   package/
